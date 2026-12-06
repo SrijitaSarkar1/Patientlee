@@ -191,6 +191,12 @@ export function ClinicDashboardApp() {
           </div>
 
           <div className="flex items-center gap-3">
+            <a
+              href="#"
+              className="text-xs font-medium text-slate-600 hover:text-slate-900 whitespace-nowrap"
+            >
+              ← Back to site
+            </a>
             <span className="hidden sm:inline text-xs text-slate-500">
               {session.user.email}
             </span>

@@ -11,6 +11,7 @@ const NAV_LINKS = [
   { label: 'Benefits', href: '#benefits' },
   { label: 'Pricing', href: '#pricing' },
   { label: 'FAQ', href: '#faq' },
+  { label: 'Clinic Log in', href: '#/app' },
 ];
 
 export function Navbar({ onOpenDemo }: NavbarProps) {
