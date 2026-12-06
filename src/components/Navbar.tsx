@@ -25,7 +25,7 @@ export function Navbar({ onOpenDemo }: NavbarProps) {
           href="#"
           className="font-display text-xl font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600"
         >
-          Dent<span className="text-blue-600">Flow</span>
+          Patient<span className="text-blue-600">lee</span>
         </a>
 
         {/* Zone 2: 5 concise single-line text links */}

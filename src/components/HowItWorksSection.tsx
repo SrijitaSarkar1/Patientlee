@@ -16,7 +16,7 @@ export function HowItWorksSection({ onOpenDemo }: HowItWorksSectionProps) {
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-2xl">
             <p className="text-xs font-semibold tracking-wide text-blue-600">
-              How DentFlow Works
+              How Patientlee Works
             </p>
             <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl text-balance">
               From WhatsApp Message to Confirmed Chair in Five Automated Steps

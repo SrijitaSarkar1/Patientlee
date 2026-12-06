@@ -22,7 +22,7 @@ export function BenefitsAndProofSection() {
               Designed Around Full Appointment Books, Not Busywork
             </h2>
             <p className="mt-4 text-base leading-relaxed text-slate-600">
-              Dental practices using DentFlow turn existing inquiry volume into predictable daily consultations while giving front-desk staff hours back every week.
+              Dental practices using Patientlee turn existing inquiry volume into predictable daily consultations while giving front-desk staff hours back every week.
             </p>
           </div>
 
@@ -60,7 +60,7 @@ export function BenefitsAndProofSection() {
               Currently onboarding our first 10 dental clinics
             </h2>
             <p className="mt-4 text-base leading-relaxed text-slate-600">
-              We are working with a small group of clinics in Patiala, Chandigarh and Panchkula to shape DentFlow.
+              We are working with a small group of clinics in Patiala, Chandigarh and Panchkula to shape Patientlee.
             </p>
           </div>
 

@@ -220,7 +220,7 @@ export function HeroDashboard() {
 
           <div className="flex-1 space-y-3 p-4">
             {activeInquiry.messages.map((msg, idx) => {
-              const isBot = msg.sender === 'dentflow';
+              const isBot = msg.sender === 'patientlee';
               return (
                 <div
                   key={`${activeInquiry.id}-${idx}`}
@@ -239,7 +239,7 @@ export function HeroDashboard() {
                         isBot ? 'text-blue-100' : 'text-slate-400'
                       }`}
                     >
-                      <span>{isBot ? 'DentFlow Auto-Reply' : 'Patient'}</span>
+                      <span>{isBot ? 'Patientlee Auto-Reply' : 'Patient'}</span>
                       <span aria-hidden="true">·</span>
                       <span>{msg.time}</span>
                       {isBot && <CheckCheck className="h-3 w-3" aria-hidden="true" />}

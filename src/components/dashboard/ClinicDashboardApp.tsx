@@ -151,7 +151,7 @@ export function ClinicDashboardApp() {
       <div className="flex min-h-screen items-center justify-center bg-slate-50">
         <div className="flex items-center gap-2.5 text-sm font-medium text-slate-600">
           <Loader2 className="h-5 w-5 animate-spin text-blue-600" aria-hidden="true" />
-          <span>Loading DentFlow...</span>
+          <span>Loading Patientlee...</span>
         </div>
       </div>
     );
@@ -182,7 +182,7 @@ export function ClinicDashboardApp() {
               href="#"
               className="font-display text-lg font-bold tracking-tight text-slate-900 shrink-0"
             >
-              Dent<span className="text-blue-600">Flow</span>
+              Patient<span className="text-blue-600">lee</span>
             </a>
             <span className="text-slate-300" aria-hidden="true">/</span>
             <span className="truncate font-display text-sm font-semibold text-slate-800">

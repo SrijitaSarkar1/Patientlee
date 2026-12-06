@@ -13,7 +13,7 @@ export interface PatientInquiry {
   appointmentSlot?: string;
   estimatedValue: string;
   messages: {
-    sender: 'patient' | 'dentflow';
+    sender: 'patient' | 'patientlee';
     text: string;
     time: string;
   }[];
@@ -73,7 +73,7 @@ export const PATIENT_INQUIRIES: PatientInquiry[] = [
         time: '10:14 AM',
       },
       {
-        sender: 'dentflow',
+        sender: 'patientlee',
         text: 'Hello! Clear aligner plans at SmileCraft start from ₹48,000 with 0% EMI options. Would you like a 15-min digital scan consultation with Dr. Priya tomorrow at 11:30 AM or 4:00 PM?',
         time: '10:14 AM',
       },
@@ -83,7 +83,7 @@ export const PATIENT_INQUIRIES: PatientInquiry[] = [
         time: '10:16 AM',
       },
       {
-        sender: 'dentflow',
+        sender: 'patientlee',
         text: 'Confirmed for tomorrow at 11:30 AM. We have shared the clinic location and will send a quick reminder 2 hours before your visit.',
         time: '10:16 AM',
       },
@@ -107,12 +107,12 @@ export const PATIENT_INQUIRIES: PatientInquiry[] = [
         time: '9:42 PM',
       },
       {
-        sender: 'dentflow',
+        sender: 'patientlee',
         text: 'Hi there, yes — we offer single-sitting rotary endodontics under local anaesthesia so the procedure is comfortable. Our morning emergency slot opens at 9:30 AM. Should I reserve it for you?',
         time: '9:42 PM',
       },
       {
-        sender: 'dentflow',
+        sender: 'patientlee',
         text: 'Quick check-in from SmileCraft Dental — are you still experiencing discomfort? We kept a 3:00 PM consultation open today if you would like the doctor to evaluate it.',
         time: '10:00 AM',
       },
@@ -136,7 +136,7 @@ export const PATIENT_INQUIRIES: PatientInquiry[] = [
         time: '11:02 AM',
       },
       {
-        sender: 'dentflow',
+        sender: 'patientlee',
         text: 'Hello! Our titanium implant consultations include a CBCT scan review and transparent treatment plan. Most patients resume normal meals within 48 hours. Which day this week works for an evaluation?',
         time: '11:02 AM',
       },
@@ -161,7 +161,7 @@ export const PATIENT_INQUIRIES: PatientInquiry[] = [
         time: '4:18 PM',
       },
       {
-        sender: 'dentflow',
+        sender: 'patientlee',
         text: 'Hello! In-clinic whitening takes 45 minutes with zero sensitivity gel. We have Thursday at 5:15 PM or Friday at 12:00 PM available. Which do you prefer?',
         time: '4:18 PM',
       },
@@ -171,7 +171,7 @@ export const PATIENT_INQUIRIES: PatientInquiry[] = [
         time: '4:24 PM',
       },
       {
-        sender: 'dentflow',
+        sender: 'patientlee',
         text: 'Your Thursday 5:15 PM whitening session is booked. Reply RESCHEDULE anytime if your plans shift.',
         time: '4:24 PM',
       },
@@ -245,8 +245,8 @@ export const HOW_IT_WORKS_STEPS = [
   },
   {
     step: '02',
-    title: 'DentFlow replies instantly and collects details',
-    summary: 'Within seconds, DentFlow sends a warm, clinic-branded answer with treatment context and asks for their preferred slot.',
+    title: 'Patientlee replies instantly and collects details',
+    summary: 'Within seconds, Patientlee sends a warm, clinic-branded answer with treatment context and asks for their preferred slot.',
     previewLabel: 'Instant Automated Reply · 9:18 PM',
     previewContent: '"Hi Riya! Yes, we are open Saturdays 9 AM – 7 PM. Scaling & whitening packages take 50 mins. Would 11:00 AM or 3:30 PM work better?"',
     clinicImpact: 'First-responder advantage before competitors reply',
@@ -254,7 +254,7 @@ export const HOW_IT_WORKS_STEPS = [
   {
     step: '03',
     title: 'Automated follow-up sequence starts',
-    summary: 'If the patient gets distracted and does not reply immediately, DentFlow sends polite, non-pushy check-ins at 4h and 24h.',
+    summary: 'If the patient gets distracted and does not reply immediately, Patientlee sends polite, non-pushy check-ins at 4h and 24h.',
     previewLabel: 'Scheduled Follow-Up · Next Day 10:00 AM',
     previewContent: '"Good morning Riya — checking in to see if you would still like us to hold a Saturday whitening slot for you?"',
     clinicImpact: 'Recovers 35–40% of silent inquiries automatically',
@@ -351,9 +351,9 @@ export const PRICING_TIERS: PricingTier[] = [
 
 export const FAQ_ITEMS = [
   {
-    question: 'Does DentFlow work with WhatsApp Business?',
+    question: 'Does Patientlee work with WhatsApp Business?',
     answer:
-      'Yes. DentFlow integrates cleanly with your clinic’s WhatsApp Business number using official Meta-approved messaging workflows so your patients chat with the exact clinic number they already know and trust.',
+      'Yes. Patientlee integrates cleanly with your clinic’s WhatsApp Business number using official Meta-approved messaging workflows so your patients chat with the exact clinic number they already know and trust.',
   },
   {
     question: 'Can messages be customized?',

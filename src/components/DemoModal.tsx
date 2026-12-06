@@ -55,7 +55,7 @@ export function DemoModal({ isOpen, initialPlan, onClose }: DemoModalProps) {
     }
 
     const message = [
-      'Hi, I would like to book a DentFlow demo.',
+      'Hi, I would like to book a Patientlee demo.',
       `Name: ${doctorName.trim()}`,
       `Clinic: ${clinicName.trim()}`,
       `Phone: ${phone.trim()}`,
@@ -122,7 +122,7 @@ export function DemoModal({ isOpen, initialPlan, onClose }: DemoModalProps) {
               onClick={handleResetAndClose}
               className="mt-6 inline-flex min-h-[44px] w-full items-center justify-center rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-medium text-white hover:bg-blue-700 cursor-pointer"
             >
-              Back to DentFlow
+              Back to Patientlee
             </button>
           </div>
         ) : (
@@ -134,7 +134,7 @@ export function DemoModal({ isOpen, initialPlan, onClose }: DemoModalProps) {
               Schedule a Free Clinic Demo
             </h3>
             <p className="mt-1.5 text-sm text-slate-600">
-              See how DentFlow automates WhatsApp follow-ups and reminders for your clinic in 15 minutes.
+              See how Patientlee automates WhatsApp follow-ups and reminders for your clinic in 15 minutes.
             </p>
 
             <form onSubmit={handleSubmit} noValidate className="mt-6 space-y-4">

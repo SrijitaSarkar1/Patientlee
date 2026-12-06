@@ -5,7 +5,7 @@ export function ProblemSection() {
   const [dailyInquiries, setDailyInquiries] = useState<number>(15);
 
   // Conservative clinic estimates: 35% of manual inquiries go cold due to delayed replies/missed follow-ups,
-  // and DentFlow recovers ~55% of those into consultations averaging ₹4,500 initial treatment value.
+  // and Patientlee recovers ~55% of those into consultations averaging ₹4,500 initial treatment value.
   const monthlyInquiries = dailyInquiries * 26;
   const atRiskInquiries = Math.round(monthlyInquiries * 0.35);
   const recoverableConsultations = Math.round(atRiskInquiries * 0.55);

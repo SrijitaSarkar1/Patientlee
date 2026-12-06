@@ -47,7 +47,7 @@ export default function App() {
               </h1>
 
               <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
-                DentFlow helps dental clinics automate WhatsApp follow-ups, reduce missed inquiries, and convert more patient conversations into booked appointments.
+                Patientlee helps dental clinics automate WhatsApp follow-ups, reduce missed inquiries, and convert more patient conversations into booked appointments.
               </p>
 
               <div className="mt-8 flex flex-wrap items-center justify-center gap-4">

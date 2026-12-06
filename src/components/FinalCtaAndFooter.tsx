@@ -15,7 +15,7 @@ export function FinalCtaAndFooter({ onOpenDemo, onOpenLegal }: FinalCtaAndFooter
             Turn More Inquiries Into Appointments
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-slate-300">
-            See how DentFlow handles your clinic’s real WhatsApp inquiries, follow-ups, and appointment reminders in a personalized 15-minute walkthrough.
+            See how Patientlee handles your clinic’s real WhatsApp inquiries, follow-ups, and appointment reminders in a personalized 15-minute walkthrough.
           </p>
           <div className="mt-8 flex justify-center">
             <button
@@ -36,7 +36,7 @@ export function FinalCtaAndFooter({ onOpenDemo, onOpenLegal }: FinalCtaAndFooter
           <div className="flex flex-col justify-between gap-8 md:flex-row md:items-center">
             <div>
               <span className="font-display text-lg font-bold tracking-tight text-slate-900">
-                Dent<span className="text-blue-600">Flow</span>
+                Patient<span className="text-blue-600">lee</span>
               </span>
               <p className="mt-1.5 text-sm text-slate-600">
                 Turn WhatsApp Inquiries Into Appointments
@@ -45,10 +45,10 @@ export function FinalCtaAndFooter({ onOpenDemo, onOpenLegal }: FinalCtaAndFooter
 
             <div className="flex flex-wrap items-center gap-6 text-sm text-slate-600">
               <a
-                href="mailto:hello@dentflow.in"
+                href="mailto:hello@patientlee.in"
                 className="transition-colors hover:text-slate-950 hover:underline hover:underline-offset-4"
               >
-                hello@dentflow.in
+                hello@patientlee.in
               </a>
               <button
                 type="button"
@@ -76,7 +76,7 @@ export function FinalCtaAndFooter({ onOpenDemo, onOpenLegal }: FinalCtaAndFooter
           </div>
 
           <div className="mt-8 border-t border-slate-100 pt-6 text-xs text-slate-500">
-            © {new Date().getFullYear()} DentFlow Healthcare Software. All rights reserved.
+            © {new Date().getFullYear()} Patientlee Healthcare Software. All rights reserved.
           </div>
         </div>
       </footer>

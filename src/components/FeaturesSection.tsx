@@ -19,7 +19,7 @@ export function FeaturesSection() {
             Consistent, Human-Sounding Follow-Up From First Message to Chair
           </h2>
           <p className="mt-4 text-base leading-relaxed text-slate-600">
-            DentFlow handles the repetitive messaging work automatically so your reception team can greet walk-in patients without letting a single WhatsApp lead go cold.
+            Patientlee handles the repetitive messaging work automatically so your reception team can greet walk-in patients without letting a single WhatsApp lead go cold.
           </p>
         </div>
 

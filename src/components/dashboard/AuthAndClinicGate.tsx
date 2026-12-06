@@ -72,7 +72,7 @@ export function AuthScreen({ initialError }: AuthScreenProps) {
             href="#"
             className="font-display text-xl font-bold tracking-tight text-slate-900"
           >
-            Dent<span className="text-blue-600">Flow</span>
+            Patient<span className="text-blue-600">lee</span>
           </a>
           <a
             href="#"
@@ -251,7 +251,7 @@ export function ClinicSetupScreen({ user, onClinicCreated, onLogout }: ClinicSet
       <header className="border-b border-slate-200 bg-white">
         <div className="mx-auto flex h-16 max-w-5xl items-center justify-between gap-4 px-4 sm:px-6">
           <a href="#" className="font-display text-xl font-bold tracking-tight text-slate-900">
-            Dent<span className="text-blue-600">Flow</span>
+            Patient<span className="text-blue-600">lee</span>
           </a>
           <div className="flex items-center gap-3">
             <span className="hidden sm:inline text-xs text-slate-500">{user.email}</span>

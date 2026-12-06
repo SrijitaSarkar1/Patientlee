@@ -48,15 +48,15 @@ export function LegalModal({ type, onClose }: LegalModalProps) {
           {isPrivacy ? (
             <>
               <p>
-                DentFlow processes clinic inquiry metadata and WhatsApp conversation logs strictly on behalf of subscribed dental practices to facilitate patient appointment scheduling and reminders.
+                Patientlee processes clinic inquiry metadata and WhatsApp conversation logs strictly on behalf of subscribed dental practices to facilitate patient appointment scheduling and reminders.
               </p>
               <p>
                 Patient phone numbers and consultation messages are encrypted in transit and at rest, never sold to third parties, and remain solely under the clinic’s data stewardship.
               </p>
               <p>
                 For privacy requests or data deletion inquiries, contact{' '}
-                <a href="mailto:hello@dentflow.in" className="font-medium text-blue-600 underline">
-                  hello@dentflow.in
+                <a href="mailto:hello@patientlee.in" className="font-medium text-blue-600 underline">
+                  hello@patientlee.in
                 </a>
                 .
               </p>
@@ -64,15 +64,15 @@ export function LegalModal({ type, onClose }: LegalModalProps) {
           ) : (
             <>
               <p>
-                DentFlow provides automated WhatsApp follow-up, appointment reminder, and lead-tracking software for authorized dental clinics and healthcare practices.
+                Patientlee provides automated WhatsApp follow-up, appointment reminder, and lead-tracking software for authorized dental clinics and healthcare practices.
               </p>
               <p>
                 Clinics are responsible for obtaining appropriate patient communication consent in accordance with WhatsApp Business messaging guidelines and applicable healthcare regulations.
               </p>
               <p>
                 Subscriptions are billed monthly and may be upgraded or cancelled prior to the next billing cycle by contacting{' '}
-                <a href="mailto:hello@dentflow.in" className="font-medium text-blue-600 underline">
-                  hello@dentflow.in
+                <a href="mailto:hello@patientlee.in" className="font-medium text-blue-600 underline">
+                  hello@patientlee.in
                 </a>
                 .
               </p>
